@@ -1,0 +1,12 @@
+{
+  "target": null,
+  "inventoryStatus": "not_started",
+  "topics": {},
+  "sourceChecks": [],
+  "nextAction": "Ask for one career target; then build its inventory",
+  "tokenUsage": {
+    "input": null,
+    "output": null,
+    "kind": "unknown"
+  }
+}
