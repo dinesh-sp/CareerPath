@@ -13,3 +13,21 @@
 
 ## Final report
 Include target, versions, inventory counts, validated/draft/blocked counts, omissions, unresolved source gaps, tests executed and outcomes, changes made, and actual/estimated/unknown token usage. If any gate fails, mark **INCOMPLETE**, not 100%.
+
+## Final ZIP Validation
+
+Before delivery:
+
+1. Generate the selected career's ZIP package.
+2. Extract the ZIP into a clean directory.
+3. Open index.html directly in a browser.
+4. Verify roadmap navigation.
+5. Verify all generated topic pages.
+6. Verify search functionality.
+7. Verify diagrams and local assets.
+8. Verify responsive layout.
+9. Verify core content works without internet.
+10. Confirm no unrelated career content is included.
+
+The ZIP deliverable is considered complete only
+when all mandatory checks pass.

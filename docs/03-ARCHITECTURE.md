@@ -17,3 +17,15 @@ Use a trusted Markdown parser and sanitizer when implementing the build. Avoid u
 
 ## Scalability
 Lazy-load selected topic pages. Keep inventory metadata separate from full prose. Generate stable URLs/anchors. Share canonical concepts across branches only when relevant to selected career.
+
+## Offline Static Website Architecture
+
+The final generated website must be fully self-contained.
+
+- Use relative paths for local assets.
+- Avoid runtime fetch() for local JSON or Markdown.
+- Pre-render learning content into HTML.
+- Bundle required CSS, JavaScript, and diagram assets.
+- Ensure index.html works through file://.
+- External YouTube links may require internet access.
+- No backend or development server is required.

@@ -28,3 +28,27 @@ Read this file, then `docs/01-PROJECT-VISION.md` and `docs/02-REQUIREMENTS.md`. 
 - Never fabricate sources, dates, video availability, test results, or completion.
 - Keep original explanations; link to third-party tutorials rather than copying them. Sanitize rendered Markdown and do not execute scripts from content.
 - Follow `docs/07-DEVELOPMENT-WORKFLOW.md` and `docs/08-TESTING-VALIDATION.md`.
+
+## Mandatory Final Deliverable
+
+After generating and validating the selected career roadmap:
+
+1. Build a complete standalone static website.
+2. Include all relevant HTML, CSS, JavaScript,
+   learning content, diagrams, and assets.
+3. Ensure the website works locally without
+   a backend, database, or development server.
+4. Do not require internet access for core
+   learning content or roadmap navigation.
+5. Package the website into a ZIP file named:
+
+   CareerPath-{SelectedCareer}.zip
+
+6. The ZIP must contain only the selected career's
+   website and required assets.
+7. Verify that index.html works after extraction.
+8. Ensure internal links, navigation, search,
+   diagrams, and learning content function correctly.
+9. Provide the final ZIP file path or download link.
+10. Never report completion if packaging or
+    local validation fails.
