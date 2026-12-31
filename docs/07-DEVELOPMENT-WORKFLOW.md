@@ -14,3 +14,19 @@ Read the manifest first; skip validated content unless invalidated by an explici
 
 ## Change control
 Changes to target, scope, approved validated content, or publishing require human authorization. No autonomous commits or deployment.
+
+## Git Workflow and Branch Safety
+
+1. Confirm the current Git branch before development.
+2. If the current branch is `main`, create a new
+   feature branch before making changes.
+3. Perform all development on the feature branch.
+4. Run tests and validation before requesting approval.
+5. Do not commit or push without user authorization.
+6. Push only the approved feature branch.
+7. Create a Pull Request only with user approval.
+8. Never merge into `main` without user approval.
+9. Never bypass repository branch protection.
+10. Include the branch name, changed files,
+    validation results, and remaining issues
+    in the final handoff report.

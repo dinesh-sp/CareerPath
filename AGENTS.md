@@ -52,3 +52,60 @@ After generating and validating the selected career roadmap:
 9. Provide the final ZIP file path or download link.
 10. Never report completion if packaging or
     local validation fails.
+
+## Git Branch Protection and Commit Policy
+
+### Mandatory Rules
+
+1. Never commit or push changes directly to the `main` branch.
+2. Never develop new features directly on `main`.
+3. Always create a dedicated feature or fix branch
+   before modifying project files.
+
+4. Use meaningful branch names:
+   - feature/fde-roadmap
+   - feature/static-website
+   - fix/roadmap-navigation
+   - docs/update-requirements
+
+5. All implementation changes must remain
+   within the assigned branch.
+
+6. Never merge changes into `main` automatically.
+
+7. Never push commits without explicit user approval.
+
+8. Never create or merge a Pull Request without
+   explicit user approval.
+
+9. Before requesting approval:
+   - Complete implementation.
+   - Run relevant tests.
+   - Validate generated content.
+   - Report changed files.
+   - Report test results.
+   - Report known issues.
+
+10. The user must review and approve changes
+    before they are merged into `main`.
+
+### Strict Prohibition
+
+The AI agent must never:
+
+- Push directly to `main`.
+- Force-push to `main`.
+- Automatically merge into `main`.
+- Bypass branch protection rules.
+- Modify repository protection settings.
+
+### Required Workflow
+
+Create Feature Branch
+    -> Implement Changes
+    -> Run Tests
+    -> Review Changes
+    -> Request User Approval
+    -> Push Feature Branch (if approved)
+    -> Create Pull Request (if approved)
+    -> Merge Only After User Approval
